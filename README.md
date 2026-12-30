@@ -3,6 +3,9 @@
 大きな文字と和紙・墨ベースの配色で、あせらず楽しめるブラウザ向けナンプレです。  
 単一 HTML ファイル（[`./numberplace.html`](./numberplace.html)）で構成されており、サーバー不要でそのまま開いて遊べます。
 
+- プレイページ: [https://masyade.github.io/numberplace/](https://masyade.github.io/numberplace/)
+- ソースコード / リポジトリ: [https://github.com/masyade/numberplace](https://github.com/masyade/numberplace)
+
 ## 主な機能
 
 - **4段階の難易度:** 入門・初級・中級・上級（唯一解チェック付きの自動生成）
