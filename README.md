@@ -2,7 +2,7 @@
 
 ![易しいナンプレの画面（左：最初の画面、右：遊んでいる画面）](./screenshot.png)
 
-**[`numberplace.html`](./numberplace.html) を開くだけで使えます。**  
+**[ここ](./numberplace.html) を押して開くだけで使えます。**  
 むずかしい準備はいりません。大きな文字で、あせらずゆっくり楽しめるナンプレです。
 
 ## 主な機能
@@ -32,3 +32,8 @@
 - 商用利用・営利目的（広告掲載、投げ銭、収益化を伴う公開・配布を含む）での利用は不可としています。
 - 本プロジェクトの下書き・実装の一部には Android 版 Qwen アプリ等の AI 支援が含まれています。モデル重み自体のライセンスとは別に、アプリ・サービス側の利用規約（個人・非商用前提）を踏まえたうえで公開・再利用してください。
 - 最終的な権利処理や商用可否の判断は各自の責任で行ってください。
+
+## リンク
+
+- プレイページ: [https://masyade.github.io/numberplace/](https://masyade.github.io/numberplace/)
+- ソースコード / リポジトリ: [https://github.com/masyade/numberplace](https://github.com/masyade/numberplace)
