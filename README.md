@@ -1,10 +1,9 @@
 # 易しいナンプレ ([`./numberplace.html`](./numberplace.html))
 
-大きな文字と和紙・墨ベースの配色で、あせらず楽しめるブラウザ向けナンプレです。  
-単一 HTML ファイル（[`./numberplace.html`](./numberplace.html)）で構成されており、サーバー不要でそのまま開いて遊べます。
+![易しいナンプレの画面（左：最初の画面、右：遊んでいる画面）](./screenshot.png)
 
-- プレイページ: [https://masyade.github.io/numberplace/](https://masyade.github.io/numberplace/)
-- ソースコード / リポジトリ: [https://github.com/masyade/numberplace](https://github.com/masyade/numberplace)
+**[`numberplace.html`](./numberplace.html) を開くだけで使えます。**  
+むずかしい準備はいりません。大きな文字で、あせらずゆっくり楽しめるナンプレです。
 
 ## 主な機能
 
@@ -16,9 +15,11 @@
 
 ## 使い方
 
-1. [`./numberplace.html`](./numberplace.html) を開くかダウンロードします。
-2. ブラウザ（Chrome / Safari / Edge など）で直接開きます。
-3. 難易度を選ぶとゲームが始まります。
+**[`numberplace.html`](./numberplace.html) を開くだけで使えます。**
+
+1. 画面が出たら、「入門」などの難しさを選んで押します。
+2. 空いているマスを押します。
+3. 下の数字を押すと、マスに数字が入ります。
 
 ## 保存データについて
 
