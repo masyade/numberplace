@@ -443,6 +443,7 @@ html[data-theme="night"] .cell.sel{background:#4d7dc9}
       </details>
 
       <p class="home-note"><svg class="ic"><use href="#i-save"/></svg>進行状況は自動保存されます</p>
+      <p class="home-note" style="margin-top:8px;gap:12px"><a href="./README.md" style="color:var(--indigo);text-decoration:underline;font-weight:800">README.md</a><a href="./" style="color:var(--indigo);text-decoration:underline;font-weight:800">一覧へ戻る</a></p>
     </div>
   </section>
 
@@ -679,7 +680,7 @@ const LS={ mem:{}, ok:true,
   set(k,v){ this.mem[k]=v; try{localStorage.setItem(k,JSON.stringify(v))}catch(e){this.ok=false} },
   remove(k){ delete this.mem[k]; try{localStorage.removeItem(k)}catch(e){} }
 };
-const K_SET='sudoku.settings.v1', K_CUR='sudoku.current.v1', K_HIS='sudoku.history.v1';
+const K_SET='numberplace.settings.v1', K_CUR='numberplace.current.v1', K_HIS='numberplace.history.v1';
 
 /* ---------- 設定 ---------- */
 let settings=Object.assign({font:'large',theme:'day',sound:true,check:false,highlight:true},LS.get(K_SET)||{});
